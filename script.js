@@ -389,3 +389,39 @@ document.getElementById("foodSearch").addEventListener("input", function() {
     console.log("RGUKT Canteen Application Started");
 
 })();
+
+particlesJS("particles-js", {
+    particles: {
+        number: {
+            value: 60
+        },
+        color: {
+            value:"#ff00ff"
+        },
+        shape: {
+            type: "circle"
+        },
+        opacity: {
+            value: 0.5
+        },
+        size: {
+            value: 3
+        },
+        move: {
+            enable: true,
+            speed: 2
+        },
+        onhover:{
+            enable: true,
+            mode:"repulse"
+
+        }
+    }
+});
+
+VanillaTilt.init(document.querySelectorAll(".food-card"), {
+    max: 15,
+    speed: 400,
+    glare: true,
+    "max-glare": 0.3
+});

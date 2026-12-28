@@ -8,7 +8,7 @@
 
     <header>
         <h1>RGUKT Campus Canteen</h1>
-        <p>Welcome to our canteen</p>
+        <p>Nuzvid -AP</p>
     </header>
 
     <nav>
@@ -20,7 +20,35 @@
         <a href="#popups">Popup Boxes</a>
         <a href="#menu">Food Menu</a>
     </nav>
+    <h1> Welcome to our Canteen</h1>
+    <h2>
+        We provide <span id="typewriter"></span>
+    </h2>
 
+    <div id="particles-js"></div>
+
+    <script src="https://unpkg.com/typewriter-effect@latest/dist/core.js"></script>
+
+    <script>
+        var app = document.getElementById('typewriter');
+
+        var typewriter = new Typewriter(app, {
+            loop: true,
+            delay: 75
+        });
+
+        typewriter
+            .typeString('Delicious Food')
+            .pauseFor(1000)
+            .deleteAll()
+            .typeString('Fresh Snacks')
+            .pauseFor(1000)
+            .deleteAll()
+            .typeString('Cool Drinks')
+            .pauseFor(1000)
+            .deleteAll()
+            .start();
+    </script>
     <section id="home">
         <h2>Welcome Students!</h2>
         <p>Order your favourite food easily.</p>
@@ -94,31 +122,36 @@
 
         <div class="food-container">
 
-            <div class="food">
+            <div class="food-card" data-tilt>
+                <img src="images/fried-rice.jpeg" alt="fried rice" width="100px" height="100px">
                 <h3>Veg Fried Rice</h3>
                 <p>Price: ₹80</p>
                 <button onclick="addToCart('Veg Fried Rice',80)">Add to Cart</button>
             </div>
 
-            <div class="food">
+            <div class="food-card" data-tilt>
+                <img src="images\chicken biryani.jpeg"" alt="fried rice" width="100px" height="100px">
                 <h3>Chicken Biryani</h3>
                 <p>Price: ₹150</p>
                 <button onclick="addToCart('Chicken Biryani',150)">Add to Cart</button>
             </div>
 
-            <div class="food">
+            <div class="food-card" data-tilt>
+                <img src="images\masala dosa.jpeg" alt="fried rice" width="100px" height="100px">
                 <h3>Masala Dosa</h3>
                 <p>Price: ₹60</p>
                 <button onclick="addToCart('Masala Dosa',60)">Add to Cart</button>
             </div>
 
-            <div class="food">
+            <div class="food-card" data-tilt>
+                <img src="images\sandwitch.jpeg" alt="fried rice" width="100px" height="100px">
                 <h3>Sandwich</h3>
                 <p>Price: ₹50</p>
                 <button onclick="addToCart('Sandwich',50)">Add to Cart</button>
             </div>
 
-            <div class="food">
+            <div class="food-card" data-tilt>
+                <img src="images\juice.jpeg"alt="fried rice" width="100px" height="100px">
                 <h3>Fresh Juice</h3>
                 <p>Price: ₹40</p>
                 <button onclick="addToCart('Fresh Juice',40)">Add to Cart</button>
@@ -141,11 +174,13 @@
 
     </section>
 
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+     <script src="script.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+
     <footer>
         <p>RGUKT Campus Canteen | JavaScript Lab Task 03</p>
     </footer>
-
-    <script src="script.js"></script>
-
 </body>
 </html>
