@@ -5,7 +5,7 @@ body {
 }
 
 header {
-    background-color: #263b50;
+    background-color:rgb(10, 4, 52);
     color: white;
     text-align: center;
     padding: 20px;
@@ -24,7 +24,7 @@ nav a {
 }
 
 section {
-    background-color: white;
+    background-color:whitesmoke;
     margin: 20px;
     padding: 20px;
     border-radius: 8px;
