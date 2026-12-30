@@ -96,19 +96,20 @@ nav {
     z-index: 10;
 }
 
-.content {
-    position: relative;
-    z-index: 1;
-}
-
 #particles-js {
     position: fixed;
     top: 0;
     left: 0;
     width: 100%;
     height: 100%;
-    z-index: 0;
+    z-index: 2;
     pointer-events: none;
+}
+
+/* Keep website content visible */
+.content {
+    position: relative;
+    z-index: 1;
 }
 
 /* Keep website content visible and clickable */
