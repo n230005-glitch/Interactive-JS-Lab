@@ -100,11 +100,19 @@ nav {
     position: relative;
     z-index: 1;
 }
-.food-card {
-    transition: transform 0.3s ease;
-    transform-style: preserve-3d;
+
+#particles-js {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
 }
 
-.food-card:hover {
-    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+/* Keep website content visible and clickable */
+body > *:not(#particles-js) {
+    position: relative;
+    z-index: 1;
 }

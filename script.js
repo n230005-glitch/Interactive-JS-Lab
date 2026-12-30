@@ -390,37 +390,102 @@ document.getElementById("foodSearch").addEventListener("input", function() {
 
 })();
 
-particlesJS(card.id, {
-        particles: {
-            number: {
-                value: 15
-            },
-            color: {
-                value: "#ff00ff"
-            },
-            shape: {
-                type: "circle"
-            },
-            opacity: {
-                value: 0.5
-            },
-            size: {
-                value: 3
-            },
-            move: {
+// FULL WEBSITE PARTICLES EFFECT
+
+particlesJS("particles-js", {
+
+    particles: {
+        number: {
+            value: 70,
+            density: {
                 enable: true,
-                speed: 1
+                value_area: 800
             }
         },
-        interactivity: {
-            events: {
-                onhover: {
-                    enable: false
+
+        color: {
+            value: "#ff00ff"
+        },
+
+        shape: {
+            type: "circle"
+        },
+
+        opacity: {
+            value: 0.6,
+            random: true
+        },
+
+        size: {
+            value: 3,
+            random: true
+        },
+
+        line_linked: {
+            enable: true,
+            distance: 150,
+            color: "#ff00ff",
+            opacity: 0.4,
+            width: 1
+        },
+
+        move: {
+            enable: true,
+            speed: 2,
+            direction: "none",
+            random: false,
+            straight: false,
+            out_mode: "out"
+        }
+    },
+
+    interactivity: {
+        detect_on: "window",
+
+        events: {
+            onhover: {
+                enable: true,
+                mode: "grab"
+            },
+
+            onclick: {
+                enable: true,
+                mode: "push"
+            },
+
+            resize: true
+        },
+
+        modes: {
+            grab: {
+                distance: 180,
+                line_linked: {
+                    opacity: 0.8
                 }
+            },
+
+            push: {
+                particles_nb: 5
             }
         }
- });
+    },
 
+    retina_detect: true
+
+});
+
+
+// PARTICLES REACT TO BUTTON CLICKS
+
+document.addEventListener("click", function(event) {
+
+    if (event.target.closest("button")) {
+
+        console.log("Button clicked - website action continues");
+
+    }
+
+});
 
 
 VanillaTilt.init(document.querySelectorAll(".food-card"), {
