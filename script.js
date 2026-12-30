@@ -390,11 +390,7 @@ document.getElementById("foodSearch").addEventListener("input", function() {
 
 })();
 
-document.querySelectorAll(".food-particles").forEach((card, index) => {
-
-    card.id = "food-particles-" + index;
-
-    particlesJS(card.id, {
+particlesJS(card.id, {
         particles: {
             number: {
                 value: 15
@@ -423,9 +419,9 @@ document.querySelectorAll(".food-particles").forEach((card, index) => {
                 }
             }
         }
-    });
+ });
 
-});
+
 
 VanillaTilt.init(document.querySelectorAll(".food-card"), {
     max: 15,
