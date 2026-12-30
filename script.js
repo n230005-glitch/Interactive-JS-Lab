@@ -417,6 +417,20 @@ particlesJS("particles-js", {
 
         }
     }
+    interactivity: {
+    events: {
+        onhover: {
+            enable: true,
+            mode: "repulse"
+        }
+    },
+    modes: {
+        repulse: {
+            distance: 100,
+            duration: 0.4
+        }
+    }
+}
 });
 
 VanillaTilt.init(document.querySelectorAll(".food-card"), {
