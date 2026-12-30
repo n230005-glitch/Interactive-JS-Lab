@@ -396,7 +396,7 @@ particlesJS("particles-js", {
             value: 60
         },
         color: {
-            value:"#ff00ff"
+            value: "#ff00ff"
         },
         shape: {
             type: "circle"
@@ -410,27 +410,23 @@ particlesJS("particles-js", {
         move: {
             enable: true,
             speed: 2
-        },
-        onhover:{
-            enable: true,
-            mode:"repulse"
-
-        }
-    }
-    interactivity: {
-    events: {
-        onhover: {
-            enable: true,
-            mode: "repulse"
         }
     },
-    modes: {
-        repulse: {
-            distance: 100,
-            duration: 0.4
+
+    interactivity: {
+        events: {
+            onhover: {
+                enable: true,
+                mode: "repulse"
+            }
+        },
+        modes: {
+            repulse: {
+                distance: 100,
+                duration: 0.4
+            }
         }
     }
-}
 });
 
 VanillaTilt.init(document.querySelectorAll(".food-card"), {
