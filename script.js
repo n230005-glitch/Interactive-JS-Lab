@@ -361,13 +361,12 @@ function placeOrder() {
 }
 
 
-// SEARCH FOOD
-
+// Search Food
 document.getElementById("foodSearch").addEventListener("input", function() {
 
     let searchValue = this.value.toLowerCase();
 
-    let foods = document.getElementsByClassName("food-card");
+    let foods = document.getElementsByClassName("food");
 
     for (let i = 0; i < foods.length; i++) {
 
@@ -391,70 +390,46 @@ document.getElementById("foodSearch").addEventListener("input", function() {
 
 })();
 
+document.querySelectorAll(".food-particles").forEach((card, index) => {
 
-// MODULE 7: PARTICLES.JS INSIDE FOOD CARDS
+    card.id = "food-particles-" + index;
 
-if (typeof particlesJS !== "undefined") {
-
-    document.querySelectorAll(".food-particles").forEach(function(card, index) {
-
-        card.id = "food-particles-" + index;
-
-        particlesJS(card.id, {
-
-            particles: {
-                number: {
-                    value: 15
-                },
-
-                color: {
-                    value: "#ff00ff"
-                },
-
-                shape: {
-                    type: "circle"
-                },
-
-                opacity: {
-                    value: 0.5
-                },
-
-                size: {
-                    value: 3
-                },
-
-                move: {
-                    enable: true,
-                    speed: 1
-                }
+    particlesJS(card.id, {
+        particles: {
+            number: {
+                value: 15
             },
-
-            interactivity: {
-                events: {
-                    onhover: {
-                        enable: false
-                    }
+            color: {
+                value: "#ff00ff"
+            },
+            shape: {
+                type: "circle"
+            },
+            opacity: {
+                value: 0.5
+            },
+            size: {
+                value: 3
+            },
+            move: {
+                enable: true,
+                speed: 1
+            }
+        },
+        interactivity: {
+            events: {
+                onhover: {
+                    enable: false
                 }
             }
-
-        });
-
+        }
     });
 
-}
+});
 
-
-// MODULE 8: VANILLA TILT
-
-if (typeof VanillaTilt !== "undefined") {
-
-    VanillaTilt.init(document.querySelectorAll(".food-card"), {
-
-        max: 15,
-        speed: 400,
-        glare: true,
-        "max-glare": 0.3
-
-    });
-
-}
+VanillaTilt.init(document.querySelectorAll(".food-card"), {
+    max: 15,
+    speed: 400,
+    glare: true,
+    "max-glare": 0.3
+});
